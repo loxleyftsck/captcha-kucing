@@ -2,7 +2,9 @@
 
 Buktikan kamu seekor kucing lewat enam ujian kecil. Senggol gelas saat pemilik sibuk membaca, duduki keyboard, kuasai kardus, abaikan camilan, tangkap laser, lalu pilih tempat tidur yang sah menurut kucing.
 
-## Cara main
+**[Main langsung di browser](https://loxleyftsck.github.io/captcha-kucing/)**
+
+## Cara main offline
 
 1. Unduh [captcha-kucing.html](./captcha-kucing.html) melalui tombol **Download raw file** di GitHub.
 2. Buka file itu di browser, pilih kucing, lalu tekan **Mulai ujian**. Seluruh permainan berjalan offline.
